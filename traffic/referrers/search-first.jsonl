@@ -55,3 +55,4 @@
 {"date":"2026-12-05","window_days":14,"referrers":[{"referrer":"Google","count":7,"uniques":7},{"referrer":"search.brave.com","count":4,"uniques":3},{"referrer":"Bing","count":3,"uniques":2}],"fetched_at":"2026-12-05T08:08:04.493Z"}
 {"date":"2026-12-06","window_days":14,"referrers":[{"referrer":"Google","count":7,"uniques":7},{"referrer":"Bing","count":3,"uniques":2},{"referrer":"search.brave.com","count":3,"uniques":2}],"fetched_at":"2026-12-06T07:53:49.612Z"}
 {"date":"2026-12-07","window_days":14,"referrers":[{"referrer":"Google","count":8,"uniques":8},{"referrer":"search.brave.com","count":3,"uniques":2},{"referrer":"Bing","count":2,"uniques":2}],"fetched_at":"2026-12-07T08:40:29.850Z"}
+{"date":"2026-12-08","window_days":14,"referrers":[{"referrer":"Google","count":7,"uniques":7},{"referrer":"Bing","count":3,"uniques":3},{"referrer":"search.brave.com","count":3,"uniques":2}],"fetched_at":"2026-12-08T11:03:18.158Z"}
