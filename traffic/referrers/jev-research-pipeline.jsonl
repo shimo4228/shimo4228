@@ -61,3 +61,4 @@
 {"date":"2026-12-11","window_days":14,"referrers":[{"referrer":"github.com","count":3,"uniques":3},{"referrer":"Google","count":2,"uniques":2}],"fetched_at":"2026-12-11T15:28:19.244Z"}
 {"date":"2026-12-12","window_days":14,"referrers":[{"referrer":"github.com","count":4,"uniques":4},{"referrer":"Google","count":2,"uniques":2}],"fetched_at":"2026-12-12T14:56:53.431Z"}
 {"date":"2026-12-13","window_days":14,"referrers":[{"referrer":"github.com","count":4,"uniques":4},{"referrer":"Google","count":2,"uniques":2}],"fetched_at":"2026-12-13T13:39:18.834Z"}
+{"date":"2026-12-14","window_days":14,"referrers":[{"referrer":"github.com","count":5,"uniques":5},{"referrer":"Google","count":1,"uniques":1}],"fetched_at":"2026-12-14T14:36:13.662Z"}
