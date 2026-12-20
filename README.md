@@ -8,6 +8,10 @@ Language: English | [日本語](README.ja.md)
 
 I'm Tatsuya Shimomoto (shimo4228). I build AI agents solo; one of them runs on a local LLM on an M1 Mac, and one of the five lines is what I noticed about the mind in meditation, written down. If you build agent harnesses, think about accountability for autonomous agents, or care about authorship in the AI age, something here is for you. This repo is a map, not the source of truth: the lines and the tools live in their own repositories, and the hub keeps the stable relationships and citation pointers in one place.
 
+## Main project
+
+[unwritten-textbook](https://github.com/shimo4228/unwritten-textbook): a course written for you alone, every morning, in a field with no textbook. Your AI agent teaches, asks, and brings each concept back until it sticks, so studying with an LLM does not end at feeling you have learned.
+
 ## Start here
 
 | If you came from | Start with |

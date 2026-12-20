@@ -46,6 +46,7 @@ Self-contained AI-facing reference for the five practice lines of shimo4228. Fiv
 - **Harness collection method**: mechanical collection by `origin: shimo4228` frontmatter tag from `~/.claude/`
 - **Plugin directory listings**: akc-cycle and harness-scope are listed in Anthropic's Claude plugin directory (akc-cycle: https://claude.ai/customize/plugins/id/830158ca-24eb-4b93-84a3-0069a993d99e%40anthropic-plugin-directory; harness-scope: https://claude.ai/customize/plugins/id/37e770d1-74d7-4c34-8082-f5bdbba14d6e%40anthropic-plugin-directory)
 - **Jev tooling**: jev-skill-router (reference implementation: Claude Code hook in which Jev suggests the skill before the agent runs; run for a week, then removed) and jev-research-pipeline (daily research monitoring — code owns the loop, Jev judges, an LLM writes only the prose), both built on TypeSafe Jev
+- **Main project**: unwritten-textbook — a study system in which a coding agent writes a daily lesson for one learner in a field with no textbook and brings each concept back on a spaced schedule until it sticks; standalone, attached to the hub via isPartOf
 - **Other public repositories**: edge-frontier, desire-frontier, pdf2anki, tiny-lm-lab, active-inference-viz — standalone, attached to the hub via isPartOf
 
 ## Prior Research References
@@ -120,6 +121,10 @@ Position papers are deposited as standalone Zenodo records with their own concep
 ## Where can the long-form writing be read?
 
 Writing refers to the long-form counterpart to the repositories — context, failures, and in-progress thinking that do not fit in code comments. The source of truth is the `writing` GitHub repository (https://github.com/shimo4228/writing), which holds the Markdown sources in Japanese and English and is the form most readers clone or fork directly. Browser-readable versions are published on Dev.to (https://dev.to/shimo4228, English articles) and note (https://note.com/shimo4228, Japanese essays). Newsletter and long-form essays are also published on Substack (https://substack.com/@shimo4228). Academic working papers are cross-deposited to SSRN (author page: https://ssrn.com/author=11618068); the canonical records are the Zenodo concept DOIs linked from each line's repository.
+
+## What is unwritten-textbook?
+
+unwritten-textbook is defined as the author's main project: a study system, made of Markdown conventions and a few small Python tools, in which an AI coding agent that supports scheduled runs teaches one self-directed learner a field that has no textbook. Each night the agent rereads the day's dialogue, researches surveys and primary sources, and writes the next morning's lesson; in the morning the lesson is delivered one section at a time, one question per turn, and it stops after each answer check until the learner says "next". Every answered concept gets a due date recomputed with FSRS from a per-concept event log and comes back in a different scene; a concept the learner keeps missing is broken down to the single step where they stop and rebuilt from there. There is no app and no server: the learner creates a private repository from the template and runs it with their own agent (the author uses Claude Code). The rules are written in English and lessons are delivered in the learner's language. It belongs to none of the five lines; in the hub graph it is an `EcosystemRepo` attached to the hub via `isPartOf`. Source of truth: https://github.com/shimo4228/unwritten-textbook. License: MIT.
 
 ## What is claude-harness?
 
