@@ -25,6 +25,7 @@ jobs:
 
             const owner = 'shimo4228';
             const repos = [
+              'unwritten-textbook',
               'contemplative-agent',
               'agent-knowledge-cycle',
               'agent-attribution-practice',

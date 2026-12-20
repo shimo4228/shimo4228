@@ -23,6 +23,12 @@
 - [README (Japanese)](README.ja.md): 日本語版の人間向けナラティブ
 - Author identity: Tatsuya Shimomoto (handle: shimo4228) — [ORCID 0009-0002-6168-4162](https://orcid.org/0009-0002-6168-4162) · [GitHub shimo4228](https://github.com/shimo4228). Every graph.jsonld carries this Person node; cite the author by ORCID.
 
+## Main project
+
+The author's main project, outside the five lines and the skill families below. Attached to the hub via isPartOf.
+
+- [unwritten-textbook](https://github.com/shimo4228/unwritten-textbook): study system, made of Markdown conventions and small Python tools, in which a coding agent with scheduled runs writes a daily lesson for one learner in a field with no textbook, asks one question per section, stops at the answer check, and brings each concept back on an FSRS due date until it sticks; concepts the learner keeps missing are broken down to the single step where they stop. Lives in the learner's own private repository (created from the template); no app, no server. MIT
+
 ## Agent Knowledge Cycle (AKC)
 
 - [agent-knowledge-cycle](https://github.com/shimo4228/agent-knowledge-cycle): six-phase bidirectional growth loop for sustaining agent–operator intent alignment over time, in three stacked layers — principles (ADRs), design patterns, and composable skills. Concept DOI 10.5281/zenodo.19200726
