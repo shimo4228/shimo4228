@@ -71,3 +71,4 @@
 {"date":"2026-12-21","window_days":14,"referrers":[{"referrer":"Google","count":4,"uniques":4},{"referrer":"chatgpt.com","count":1,"uniques":1}],"fetched_at":"2026-12-21T05:57:48.267Z"}
 {"date":"2026-12-22","window_days":14,"referrers":[{"referrer":"Google","count":4,"uniques":4},{"referrer":"DuckDuckGo","count":1,"uniques":1},{"referrer":"chatgpt.com","count":1,"uniques":1}],"fetched_at":"2026-12-22T06:52:54.934Z"}
 {"date":"2026-12-23","window_days":14,"referrers":[{"referrer":"Google","count":4,"uniques":4},{"referrer":"DuckDuckGo","count":1,"uniques":1},{"referrer":"chatgpt.com","count":1,"uniques":1}],"fetched_at":"2026-12-23T06:20:01.384Z"}
+{"date":"2026-12-24","window_days":14,"referrers":[{"referrer":"Google","count":3,"uniques":3},{"referrer":"DuckDuckGo","count":1,"uniques":1}],"fetched_at":"2026-12-24T06:28:52.579Z"}
