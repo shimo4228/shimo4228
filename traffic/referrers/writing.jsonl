@@ -78,3 +78,4 @@
 {"date":"2026-12-28","window_days":14,"referrers":[{"referrer":"webfiddle.net","count":7,"uniques":7},{"referrer":"Google","count":2,"uniques":2}],"fetched_at":"2026-12-28T07:04:55.151Z"}
 {"date":"2026-12-29","window_days":14,"referrers":[{"referrer":"webfiddle.net","count":7,"uniques":7},{"referrer":"Google","count":2,"uniques":2}],"fetched_at":"2026-12-29T07:29:38.825Z"}
 {"date":"2026-12-30","window_days":14,"referrers":[{"referrer":"webfiddle.net","count":7,"uniques":7},{"referrer":"Google","count":1,"uniques":1},{"referrer":"github.com","count":1,"uniques":1}],"fetched_at":"2026-12-30T06:55:20.880Z"}
+{"date":"2026-12-31","window_days":14,"referrers":[{"referrer":"webfiddle.net","count":7,"uniques":7},{"referrer":"Google","count":1,"uniques":1},{"referrer":"github.com","count":1,"uniques":1}],"fetched_at":"2026-12-31T06:57:40.916Z"}
