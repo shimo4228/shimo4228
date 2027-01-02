@@ -80,3 +80,4 @@
 {"date":"2026-12-30","window_days":14,"referrers":[{"referrer":"Google","count":6,"uniques":6},{"referrer":"Bing","count":5,"uniques":3},{"referrer":"chatgpt.com","count":1,"uniques":1}],"fetched_at":"2026-12-30T06:55:20.880Z"}
 {"date":"2026-12-31","window_days":14,"referrers":[{"referrer":"Google","count":6,"uniques":6},{"referrer":"Bing","count":5,"uniques":3},{"referrer":"chatgpt.com","count":1,"uniques":1}],"fetched_at":"2026-12-31T06:57:40.916Z"}
 {"date":"2027-01-01","window_days":14,"referrers":[{"referrer":"Google","count":7,"uniques":7},{"referrer":"Bing","count":5,"uniques":3},{"referrer":"chatgpt.com","count":1,"uniques":1}],"fetched_at":"2027-01-01T07:21:54.525Z"}
+{"date":"2027-01-02","window_days":14,"referrers":[{"referrer":"Google","count":8,"uniques":8},{"referrer":"Bing","count":4,"uniques":2},{"referrer":"chatgpt.com","count":2,"uniques":2}],"fetched_at":"2027-01-02T06:52:10.362Z"}
